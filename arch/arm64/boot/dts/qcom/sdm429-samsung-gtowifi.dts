@@ -988,6 +988,10 @@
 	vddxo-supply = <&pm8953_l7>;
 };
 
+&venus_mem {
+	status = "okay";
+};
+
 &wcnss_mem {
 	status = "okay";
 };
